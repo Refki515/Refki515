@@ -1,6 +1,12 @@
-# Praktikum Pemrograman Mobile - Flutter
+# 👋 Halo, Saya Muhammad Refki Andesta! 🎉
 
-Repositori induk praktikum Pemrograman Mobile (Flutter) - Semester 5.
+Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
+
+## 📋 Informasi Pribadi
+- **Nama**: Muhammad Refki Andesta
+- **NIM**: 240605110232
+
+## 📱 Daftar Proyek Praktikum Mobile
 
 | Modul | Topik / Materi | Repository | Laporan PDF |
 |:---:|---|:---:|:---:|
@@ -15,7 +21,10 @@ Repositori induk praktikum Pemrograman Mobile (Flutter) - Semester 5.
 | 09 | StatefulWidget | [Modul-09](https://github.com/Refki515/Modul-09-StatefulWidget) | - |
 | 10 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization | [Modul-10](https://github.com/Refki515/Modul-10-Desain-GUI-Navigasi-dan-Integrasi-API-dengan-JSON-Serialization-di-Flutter) | [PDF](https://github.com/Refki515/Modul-10-Desain-GUI-Navigasi-dan-Integrasi-API-dengan-JSON-Serialization-di-Flutter/blob/main/240605110232_Muhammad%20Refki%20Andesta_Laporan%20dan%20Tugas%20Praktikum%20modul%2010.pdf) |
 | 11 | Manajemen State dengan GetX | [Modul-11](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX) | [PDF](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX/blob/main/240605110232_Muhammad%20Refki%20Andesta_Laporan%20dan%20Tugas%20Praktikum%20modul%2011.pdf) |
-| 13 | Operasi CRUD di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad_Refki_Andesta.pdf) |
+| 12 | Akses Lokasi dengan GPS di Flutter | [Modul-12-Geolocator-dan-Geocoding](https://github.com/Refki515/Modul-12-Geolocator-dan-Geocoding) | - |
+| 13 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad_Refki_Andesta.pdf) |
+| UTS | Proyek Aplikasi PetCare (MVVM, Navigasi, JSON Asset) | [petcareUTSMobile](https://github.com/Refki515/petcareUTSMobile) | [PDF](https://github.com/Refki515/petcareUTSMobile/blob/main/Laporan_UTS_PetCare.pdf) |
 
 ---
+*Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
 **Author**: Muhammad Refki Andesta (240605110232)
