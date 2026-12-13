@@ -23,7 +23,8 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 | 11 | Manajemen State dengan GetX | [Modul-11](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX) | [PDF](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX/blob/main/240605110232_Muhammad%20Refki%20Andesta_Laporan%20dan%20Tugas%20Praktikum%20modul%2011.pdf) |
 | 12 | Akses Lokasi dengan GPS di Flutter | [Modul-12](https://github.com/Refki515/Modul-12) | - |
 | 13 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad_Refki_Andesta.pdf) |
-| UAS | UAS PetCare (MVVM, Navigasi, JSON) | [UAS-PetCare](https://github.com/Refki515/Modul-14-UAS-PetCare) | - |
+| UTS | Proyek Aplikasi PetCare (MVVM, Navigasi, JSON Asset) | [petcareUTSMobile](https://github.com/Refki515/petcareUTSMobile) | - |
+| UAS | UAS PetCare (MVVM, Navigasi, JSON) | [Modul-14-UAS-PetCare](https://github.com/Refki515/Modul-14-UAS-PetCare) | - |
 
 ---
 *Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
