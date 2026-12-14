@@ -5,17 +5,17 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 ## 📋 Informasi Pribadi
 - **Nama**: Muhammad Refki Andesta
 - **NIM**: 240605110232
-- **Fakultas / Jurusan**: Saintek / Teknik Informatika
-- **Kampus**: UIN Maulana Malik Ibrahim Malang
-
----
 
 ## 🛠️ Tech Stack & Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,html,css,js,ts,react,nodejs,mysql,sqlite,figma,windows" alt="Tech Stack" />
 </p>
 
----
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Refki515&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Refki515&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ## 📱 Daftar Proyek Praktikum Mobile
 
@@ -39,18 +39,9 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Refki515&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Refki515&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-*Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
----
 ### 🎮 Pac-Man Fan
 <p align="center">
-  <img src="https://github.com/Refki515/Refki515/blob/main/assets/pacman.gif" alt="Pacman" />
+  <img src="https://custom-icon-badges.demolab.com/badge/-Pac%20Fan-%23f47269?style=for-the-badge&logo=ghost&logoColor=white" alt="Pac-Man Fan" />
 </p>
 
 ---
