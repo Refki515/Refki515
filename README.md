@@ -6,6 +6,11 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 - **Nama**: Muhammad Refki Andesta
 - **NIM**: 240605110232
 
+### 🌐 Connect with Me
+<a href="https://www.linkedin.com/in/muhamad-refki-andesta"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.instagram.com/rpkadst/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+<a href="https://github.com/Refki515"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=white&logoColor=black"></a>
+
 ## 🛠️ Tech Stack & Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,html,css,js,ts,react,nodejs,mysql,sqlite,figma,windows" alt="Tech Stack" />
@@ -33,7 +38,7 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 
 ---
 
-### 🕹️ Breakout Contribution Graph
+### 🎮 Pac-Man Contribution Graph
 <p align="center">
     <img src="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph.svg" alt="breakout contribution graph">
 </p>
