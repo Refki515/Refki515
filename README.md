@@ -9,7 +9,7 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 ### 🌐 Connect with Me
 <a href="https://www.linkedin.com/in/muhamad-refki-andesta"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://www.instagram.com/rpkadst/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-<a href="https://github.com/Refki515"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=white&logoColor=black"></a>
+<a href="https://github.com/Refki515"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badgehttps://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=white&logoColor=blacklogo=githubhttps://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=white&logoColor=blackcolor=181717https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=white&logoColor=blacklogoColor=white"></a>
 
 ## 🛠️ Tech Stack & Tools
 <p align="left">
