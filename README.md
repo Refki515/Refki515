@@ -38,10 +38,12 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 
 ---
 
-### 🎮 Pac-Man Contribution Graph
-<p align="center">
-    <img src="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph.svg" alt="breakout contribution graph">
-</p>
+### 🕹️ Breakout Contribution Graph
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph-dark.svg">
+    <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph-dark.svg">
+</picture>
 
 ---
 *Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
