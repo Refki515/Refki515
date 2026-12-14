@@ -11,12 +11,6 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
   <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,html,css,js,ts,react,nodejs,mysql,sqlite,figma,windows" alt="Tech Stack" />
 </p>
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Refki515&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Refki515&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
 ## 📱 Daftar Proyek Praktikum Mobile
 
 | Modul | Topik / Materi | Repository | Laporan PDF |
