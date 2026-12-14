@@ -5,6 +5,17 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 ## 📋 Informasi Pribadi
 - **Nama**: Muhammad Refki Andesta
 - **NIM**: 240605110232
+- **Fakultas / Jurusan**: Saintek / Teknik Informatika
+- **Kampus**: UIN Maulana Malik Ibrahim Malang
+
+---
+
+## 🛠️ Tech Stack & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,vscode,html,css,js,ts,react,nodejs,mysql,sqlite,figma,windows" alt="Tech Stack" />
+</p>
+
+---
 
 ## 📱 Daftar Proyek Praktikum Mobile
 
@@ -25,6 +36,14 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 | 13 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad_Refki_Andesta.pdf) |
 | UTS | Proyek Aplikasi PetCare (MVVM, Navigasi, JSON Asset) | [petcareUTSMobile](https://github.com/Refki515/petcareUTSMobile) | [PDF](https://github.com/Refki515/Praktikum-Pemrograman-Mobile/blob/main/Laporan_UTS_PetCare_Muhammad_Refki_Andesta_240605110232.pdf) |
 | UAS | UAS PetCare (MVVM, Navigasi, JSON) | [UAS-PetCare](https://github.com/Refki515/Modul-14-UAS-PetCare) | [PDF](https://github.com/Refki515/Modul-14-UAS-PetCare/blob/main/Laporan_UAS_PetCare_Muhammad_Refki_Andesta_240605110232.pdf) |
+
+---
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Refki515&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Refki515&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 *Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
