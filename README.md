@@ -27,14 +27,18 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 | 10 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization | [Modul-10](https://github.com/Refki515/Modul-10-Desain-GUI-Navigasi-dan-Integrasi-API-dengan-JSON-Serialization-di-Flutter) | [PDF](https://github.com/Refki515/Modul-10-Desain-GUI-Navigasi-dan-Integrasi-API-dengan-JSON-Serialization-di-Flutter/blob/main/240605110232_Muhammad%20Refki%20Andesta_Laporan%20dan%20Tugas%20Praktikum%20modul%2010.pdf) |
 | 11 | Manajemen State dengan GetX | [Modul-11](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX) | [PDF](https://github.com/Refki515/Modul-11-Manajemen-State-dengan-GetX/blob/main/240605110232_Muhammad%20Refki%20Andesta_Laporan%20dan%20Tugas%20Praktikum%20modul%2011.pdf) |
 | 12 | Akses Lokasi dengan GPS di Flutter | [Modul-12](https://github.com/Refki515/Modul-12) | [PDF](https://github.com/Refki515/Modul-12/blob/main/Laporan_Praktikum_Modul_12_Muhammad_Refki_Andesta.pdf) |
-| 13 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad_Refki_Andesta.pdf) |
+| 13 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad%20Refki%20Andesta.pdf) |
 | UTS | Proyek Aplikasi PetCare (MVVM, Navigasi, JSON Asset) | [petcareUTSMobile](https://github.com/Refki515/petcareUTSMobile) | [PDF](https://github.com/Refki515/Praktikum-Pemrograman-Mobile/blob/main/Laporan_UTS_PetCare_Muhammad_Refki_Andesta_240605110232.pdf) |
 | UAS | UAS PetCare (MVVM, Navigasi, JSON) | [UAS-PetCare](https://github.com/Refki515/Modul-14-UAS-PetCare) | [PDF](https://github.com/Refki515/Modul-14-UAS-PetCare/blob/main/Laporan_UAS_PetCare_Muhammad_Refki_Andesta_240605110232.pdf) |
 
 ---
 
-### 🎮 Pac-Man Contribution Graph
-![Pac-Man contribution graph](https://raw.githubusercontent.com/Refki515/Refki515/output/pacman.svg)
+### 🕹️ Breakout Contribution Graph
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph.svg">
+    <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/Refki515/Refki515/output/breakout-contribution-graph.svg">
+</picture>
 
 ---
 *Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
