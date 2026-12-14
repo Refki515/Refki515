@@ -47,4 +47,12 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 
 ---
 *Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
+---
+### 🎮 Pac-Man Fan
+<p align="center">
+  <img src="https://github.com/Refki515/Refki515/blob/main/assets/pacman.gif" alt="Pacman" />
+</p>
+
+---
+*Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
 **Author**: Muhammad Refki Andesta (240605110232)
