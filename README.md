@@ -33,10 +33,8 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 
 ---
 
-### 🎮 Pac-Man Fan
-<p align="center">
-  <img src="https://custom-icon-badges.demolab.com/badge/-Pac%20Fan-%23f47269?style=for-the-badge&logo=ghost&logoColor=white" alt="Pac-Man Fan" />
-</p>
+### 🎮 Pac-Man Contribution Graph
+![Pac-Man contribution graph](https://raw.githubusercontent.com/Refki515/Refki515/output/pacman.svg)
 
 ---
 *Repositori induk: [Praktikum-Pemrograman-Mobile](https://github.com/Refki515/Praktikum-Pemrograman-Mobile)*
