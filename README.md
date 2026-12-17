@@ -34,7 +34,7 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 | 12 | Akses Lokasi dengan GPS di Flutter | [Modul-12](https://github.com/Refki515/Modul-12) | [PDF](https://github.com/Refki515/Praktikum-Pemrograman-Mobile/blob/main/laporan/Laporan_Praktikum_Modul_12_Muhammad_Refki_Andesta.pdf) |
 | 13 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul-13](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API) | [PDF](https://github.com/Refki515/Modul-13-Operasi-CRUD-Create-Read-Update-Delete-di-Flutter-dengan-REST-API/blob/main/Laporan_Praktikum_Modul_13_240605110232_Muhammad_Refki_Andesta.pdf) |
 | UTS | Proyek Aplikasi PetCare (MVVM, Navigasi, JSON Asset) | [petcareUTSMobile](https://github.com/Refki515/petcareUTSMobile) | [PDF](https://github.com/Refki515/Praktikum-Pemrograman-Mobile/blob/main/Laporan_UTS_PetCare_Muhammad_Refki_Andesta_240605110232.pdf) |
-| UAS | UAS PetCare (MVVM, Navigasi, JSON) | [UAS-PetCare](https://github.com/Refki515/Modul-14-UAS-PetCare) | [PDF](https://github.com/Refki515/Praktikum-Pemrograman-Mobile/blob/main/laporan/Laporan_UAS_PetCare_Muhammad_Refki_Andesta_240605110232.pdf) |
+| UAS | UAS PetCare (MVVM, Navigasi, JSON) | [UAS-PetCare](https://github.com/Refki515/Modul-14-UAS-PetCare) | [PDF](https://github.com/Refki515/Praktikum-Pemrograman-Mobile/blob/main/laporan/https://github.com/Refki515/Praktikum-Pemrograman-Mobile/blob/main/laporan/Laporan_UAS_PetCare_Muhammad_Refki_Andesta_Revisi_Terbaru.pdf) |
 
 ---
 
